@@ -1,0 +1,79 @@
+
+body {
+    color: antiquewhite;
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: black;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    background-color: #0EC38A;
+}
+
+.logo {
+    width: 5%;
+    color: #066016;
+    text-align: center;
+}
+
+nav {
+    width: 45%;
+    margin-left: 40px;
+    margin-right: auto;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-evenly;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+}
+
+#home {
+    text-align: center;
+}
+
+#about h2 {
+    text-align: center;
+}
+
+#about {
+    width: 30%;
+    background-color: #0EC38A;
+    padding: 10px;
+}
+
+#projects {
+    width: 30%; 
+    background-color: #0EC38A;
+    padding: 10px;
+}
+
+#projects h2 {
+    text-align: center;
+}
+
+.conteudo {
+    background-color: black;
+    color: whitesmoke;
+    display: flex;
+    justify-content: space-between;
+    height: 60vh;
+    padding-left: 130px;
+    padding-right: 130px;
+}
+
+#contact {
+    background-color: black;
+    color: whitesmoke;
+    padding: 20px;
+}
